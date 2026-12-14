@@ -1,0 +1,3493 @@
+{
+ "meta": {
+  "reihe": 200412,
+  "pruefungen": 399,
+  "fehler": 0,
+  "check_n": 100,
+  "tol_zaehlung": 2
+ },
+ "e1": [
+  {
+   "form": "zufällig",
+   "lam": 0.2,
+   "N": 25,
+   "R": 2000,
+   "richtig": 0,
+   "fehl": 2000,
+   "ein_kante": 10
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.2,
+   "N": 50,
+   "R": 2000,
+   "richtig": 6,
+   "fehl": 1994,
+   "ein_kante": 67
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.2,
+   "N": 100,
+   "R": 2000,
+   "richtig": 70,
+   "fehl": 1930,
+   "ein_kante": 390
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.2,
+   "N": 200,
+   "R": 2000,
+   "richtig": 556,
+   "fehl": 1444,
+   "ein_kante": 862
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.2,
+   "N": 400,
+   "R": 2000,
+   "richtig": 1632,
+   "fehl": 368,
+   "ein_kante": 337
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.2,
+   "N": 800,
+   "R": 2000,
+   "richtig": 1994,
+   "fehl": 6,
+   "ein_kante": 6
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.2,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.2,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.4,
+   "N": 25,
+   "R": 2000,
+   "richtig": 41,
+   "fehl": 1959,
+   "ein_kante": 307
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.4,
+   "N": 50,
+   "R": 2000,
+   "richtig": 417,
+   "fehl": 1583,
+   "ein_kante": 846
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.4,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1481,
+   "fehl": 519,
+   "ein_kante": 476
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.4,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1978,
+   "fehl": 22,
+   "ein_kante": 22
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.4,
+   "N": 400,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.4,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.4,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.4,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.6,
+   "N": 25,
+   "R": 2000,
+   "richtig": 385,
+   "fehl": 1615,
+   "ein_kante": 749
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.6,
+   "N": 50,
+   "R": 2000,
+   "richtig": 1288,
+   "fehl": 712,
+   "ein_kante": 602
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.6,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1925,
+   "fehl": 75,
+   "ein_kante": 74
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.6,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1999,
+   "fehl": 1,
+   "ein_kante": 1
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.6,
+   "N": 400,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.6,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.6,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.6,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.8,
+   "N": 25,
+   "R": 2000,
+   "richtig": 446,
+   "fehl": 1554,
+   "ein_kante": 704
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.8,
+   "N": 50,
+   "R": 2000,
+   "richtig": 1358,
+   "fehl": 642,
+   "ein_kante": 530
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.8,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1922,
+   "fehl": 78,
+   "ein_kante": 77
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.8,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1999,
+   "fehl": 1,
+   "ein_kante": 1
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.8,
+   "N": 400,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.8,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.8,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.8,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.9,
+   "N": 25,
+   "R": 2000,
+   "richtig": 180,
+   "fehl": 1820,
+   "ein_kante": 397
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.9,
+   "N": 50,
+   "R": 2000,
+   "richtig": 802,
+   "fehl": 1198,
+   "ein_kante": 689
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.9,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1697,
+   "fehl": 303,
+   "ein_kante": 270
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.9,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1985,
+   "fehl": 15,
+   "ein_kante": 15
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.9,
+   "N": 400,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.9,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.9,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.9,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.95,
+   "N": 25,
+   "R": 2000,
+   "richtig": 35,
+   "fehl": 1965,
+   "ein_kante": 143
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.95,
+   "N": 50,
+   "R": 2000,
+   "richtig": 242,
+   "fehl": 1758,
+   "ein_kante": 445
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.95,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1066,
+   "fehl": 934,
+   "ein_kante": 526
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.95,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1829,
+   "fehl": 171,
+   "ein_kante": 137
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.95,
+   "N": 400,
+   "R": 2000,
+   "richtig": 1998,
+   "fehl": 2,
+   "ein_kante": 2
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.95,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.95,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.95,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.99,
+   "N": 25,
+   "R": 2000,
+   "richtig": 0,
+   "fehl": 2000,
+   "ein_kante": 10
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.99,
+   "N": 50,
+   "R": 2000,
+   "richtig": 2,
+   "fehl": 1998,
+   "ein_kante": 26
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.99,
+   "N": 100,
+   "R": 2000,
+   "richtig": 23,
+   "fehl": 1977,
+   "ein_kante": 117
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.99,
+   "N": 200,
+   "R": 2000,
+   "richtig": 175,
+   "fehl": 1825,
+   "ein_kante": 362
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.99,
+   "N": 400,
+   "R": 2000,
+   "richtig": 879,
+   "fehl": 1121,
+   "ein_kante": 483
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.99,
+   "N": 800,
+   "R": 2000,
+   "richtig": 1768,
+   "fehl": 232,
+   "ein_kante": 145
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.99,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 1989,
+   "fehl": 11,
+   "ein_kante": 8
+  },
+  {
+   "form": "zufällig",
+   "lam": 0.99,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.2,
+   "N": 25,
+   "R": 2000,
+   "richtig": 0,
+   "fehl": 2000,
+   "ein_kante": 10
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.2,
+   "N": 50,
+   "R": 2000,
+   "richtig": 7,
+   "fehl": 1993,
+   "ein_kante": 63
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.2,
+   "N": 100,
+   "R": 2000,
+   "richtig": 47,
+   "fehl": 1953,
+   "ein_kante": 401
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.2,
+   "N": 200,
+   "R": 2000,
+   "richtig": 480,
+   "fehl": 1520,
+   "ein_kante": 903
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.2,
+   "N": 400,
+   "R": 2000,
+   "richtig": 1589,
+   "fehl": 411,
+   "ein_kante": 385
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.2,
+   "N": 800,
+   "R": 2000,
+   "richtig": 1985,
+   "fehl": 15,
+   "ein_kante": 15
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.2,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.2,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.4,
+   "N": 25,
+   "R": 2000,
+   "richtig": 57,
+   "fehl": 1943,
+   "ein_kante": 325
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.4,
+   "N": 50,
+   "R": 2000,
+   "richtig": 436,
+   "fehl": 1564,
+   "ein_kante": 879
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.4,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1548,
+   "fehl": 452,
+   "ein_kante": 412
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.4,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1978,
+   "fehl": 22,
+   "ein_kante": 22
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.4,
+   "N": 400,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.4,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.4,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.4,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.6,
+   "N": 25,
+   "R": 2000,
+   "richtig": 442,
+   "fehl": 1558,
+   "ein_kante": 804
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.6,
+   "N": 50,
+   "R": 2000,
+   "richtig": 1455,
+   "fehl": 545,
+   "ein_kante": 483
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.6,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1951,
+   "fehl": 49,
+   "ein_kante": 49
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.6,
+   "N": 200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.6,
+   "N": 400,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.6,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.6,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.6,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.8,
+   "N": 25,
+   "R": 2000,
+   "richtig": 583,
+   "fehl": 1417,
+   "ein_kante": 724
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.8,
+   "N": 50,
+   "R": 2000,
+   "richtig": 1425,
+   "fehl": 575,
+   "ein_kante": 473
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.8,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1943,
+   "fehl": 57,
+   "ein_kante": 57
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.8,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1999,
+   "fehl": 1,
+   "ein_kante": 1
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.8,
+   "N": 400,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.8,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.8,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.8,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.9,
+   "N": 25,
+   "R": 2000,
+   "richtig": 237,
+   "fehl": 1763,
+   "ein_kante": 565
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.9,
+   "N": 50,
+   "R": 2000,
+   "richtig": 995,
+   "fehl": 1005,
+   "ein_kante": 627
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.9,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1752,
+   "fehl": 248,
+   "ein_kante": 219
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.9,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1990,
+   "fehl": 10,
+   "ein_kante": 10
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.9,
+   "N": 400,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.9,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.9,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.9,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.95,
+   "N": 25,
+   "R": 2000,
+   "richtig": 53,
+   "fehl": 1947,
+   "ein_kante": 233
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.95,
+   "N": 50,
+   "R": 2000,
+   "richtig": 341,
+   "fehl": 1659,
+   "ein_kante": 550
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.95,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1155,
+   "fehl": 845,
+   "ein_kante": 553
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.95,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1842,
+   "fehl": 158,
+   "ein_kante": 133
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.95,
+   "N": 400,
+   "R": 2000,
+   "richtig": 1995,
+   "fehl": 5,
+   "ein_kante": 5
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.95,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.95,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.95,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.99,
+   "N": 25,
+   "R": 2000,
+   "richtig": 0,
+   "fehl": 2000,
+   "ein_kante": 11
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.99,
+   "N": 50,
+   "R": 2000,
+   "richtig": 10,
+   "fehl": 1990,
+   "ein_kante": 41
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.99,
+   "N": 100,
+   "R": 2000,
+   "richtig": 32,
+   "fehl": 1968,
+   "ein_kante": 198
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.99,
+   "N": 200,
+   "R": 2000,
+   "richtig": 227,
+   "fehl": 1773,
+   "ein_kante": 483
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.99,
+   "N": 400,
+   "R": 2000,
+   "richtig": 1018,
+   "fehl": 982,
+   "ein_kante": 538
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.99,
+   "N": 800,
+   "R": 2000,
+   "richtig": 1825,
+   "fehl": 175,
+   "ein_kante": 124
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.99,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 1996,
+   "fehl": 4,
+   "ein_kante": 2
+  },
+  {
+   "form": "Pfad",
+   "lam": 0.99,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.2,
+   "N": 25,
+   "R": 2000,
+   "richtig": 0,
+   "fehl": 2000,
+   "ein_kante": 5
+  },
+  {
+   "form": "Stern",
+   "lam": 0.2,
+   "N": 50,
+   "R": 2000,
+   "richtig": 6,
+   "fehl": 1994,
+   "ein_kante": 46
+  },
+  {
+   "form": "Stern",
+   "lam": 0.2,
+   "N": 100,
+   "R": 2000,
+   "richtig": 73,
+   "fehl": 1927,
+   "ein_kante": 301
+  },
+  {
+   "form": "Stern",
+   "lam": 0.2,
+   "N": 200,
+   "R": 2000,
+   "richtig": 548,
+   "fehl": 1452,
+   "ein_kante": 835
+  },
+  {
+   "form": "Stern",
+   "lam": 0.2,
+   "N": 400,
+   "R": 2000,
+   "richtig": 1639,
+   "fehl": 361,
+   "ein_kante": 328
+  },
+  {
+   "form": "Stern",
+   "lam": 0.2,
+   "N": 800,
+   "R": 2000,
+   "richtig": 1990,
+   "fehl": 10,
+   "ein_kante": 10
+  },
+  {
+   "form": "Stern",
+   "lam": 0.2,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.2,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.4,
+   "N": 25,
+   "R": 2000,
+   "richtig": 20,
+   "fehl": 1980,
+   "ein_kante": 120
+  },
+  {
+   "form": "Stern",
+   "lam": 0.4,
+   "N": 50,
+   "R": 2000,
+   "richtig": 262,
+   "fehl": 1738,
+   "ein_kante": 692
+  },
+  {
+   "form": "Stern",
+   "lam": 0.4,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1254,
+   "fehl": 746,
+   "ein_kante": 637
+  },
+  {
+   "form": "Stern",
+   "lam": 0.4,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1945,
+   "fehl": 55,
+   "ein_kante": 55
+  },
+  {
+   "form": "Stern",
+   "lam": 0.4,
+   "N": 400,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.4,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.4,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.4,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.6,
+   "N": 25,
+   "R": 2000,
+   "richtig": 78,
+   "fehl": 1922,
+   "ein_kante": 424
+  },
+  {
+   "form": "Stern",
+   "lam": 0.6,
+   "N": 50,
+   "R": 2000,
+   "richtig": 739,
+   "fehl": 1261,
+   "ein_kante": 861
+  },
+  {
+   "form": "Stern",
+   "lam": 0.6,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1828,
+   "fehl": 172,
+   "ein_kante": 160
+  },
+  {
+   "form": "Stern",
+   "lam": 0.6,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1995,
+   "fehl": 5,
+   "ein_kante": 5
+  },
+  {
+   "form": "Stern",
+   "lam": 0.6,
+   "N": 400,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.6,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.6,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.6,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.8,
+   "N": 25,
+   "R": 2000,
+   "richtig": 79,
+   "fehl": 1921,
+   "ein_kante": 334
+  },
+  {
+   "form": "Stern",
+   "lam": 0.8,
+   "N": 50,
+   "R": 2000,
+   "richtig": 798,
+   "fehl": 1202,
+   "ein_kante": 741
+  },
+  {
+   "form": "Stern",
+   "lam": 0.8,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1792,
+   "fehl": 208,
+   "ein_kante": 193
+  },
+  {
+   "form": "Stern",
+   "lam": 0.8,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1996,
+   "fehl": 4,
+   "ein_kante": 4
+  },
+  {
+   "form": "Stern",
+   "lam": 0.8,
+   "N": 400,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.8,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.8,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.8,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.9,
+   "N": 25,
+   "R": 2000,
+   "richtig": 26,
+   "fehl": 1974,
+   "ein_kante": 103
+  },
+  {
+   "form": "Stern",
+   "lam": 0.9,
+   "N": 50,
+   "R": 2000,
+   "richtig": 375,
+   "fehl": 1625,
+   "ein_kante": 514
+  },
+  {
+   "form": "Stern",
+   "lam": 0.9,
+   "N": 100,
+   "R": 2000,
+   "richtig": 1379,
+   "fehl": 621,
+   "ein_kante": 443
+  },
+  {
+   "form": "Stern",
+   "lam": 0.9,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1964,
+   "fehl": 36,
+   "ein_kante": 33
+  },
+  {
+   "form": "Stern",
+   "lam": 0.9,
+   "N": 400,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.9,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.9,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.9,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.95,
+   "N": 25,
+   "R": 2000,
+   "richtig": 1,
+   "fehl": 1999,
+   "ein_kante": 20
+  },
+  {
+   "form": "Stern",
+   "lam": 0.95,
+   "N": 50,
+   "R": 2000,
+   "richtig": 86,
+   "fehl": 1914,
+   "ein_kante": 131
+  },
+  {
+   "form": "Stern",
+   "lam": 0.95,
+   "N": 100,
+   "R": 2000,
+   "richtig": 684,
+   "fehl": 1316,
+   "ein_kante": 439
+  },
+  {
+   "form": "Stern",
+   "lam": 0.95,
+   "N": 200,
+   "R": 2000,
+   "richtig": 1675,
+   "fehl": 325,
+   "ein_kante": 225
+  },
+  {
+   "form": "Stern",
+   "lam": 0.95,
+   "N": 400,
+   "R": 2000,
+   "richtig": 1987,
+   "fehl": 13,
+   "ein_kante": 13
+  },
+  {
+   "form": "Stern",
+   "lam": 0.95,
+   "N": 800,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.95,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.95,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  },
+  {
+   "form": "Stern",
+   "lam": 0.99,
+   "N": 25,
+   "R": 2000,
+   "richtig": 0,
+   "fehl": 2000,
+   "ein_kante": 1
+  },
+  {
+   "form": "Stern",
+   "lam": 0.99,
+   "N": 50,
+   "R": 2000,
+   "richtig": 0,
+   "fehl": 2000,
+   "ein_kante": 3
+  },
+  {
+   "form": "Stern",
+   "lam": 0.99,
+   "N": 100,
+   "R": 2000,
+   "richtig": 3,
+   "fehl": 1997,
+   "ein_kante": 9
+  },
+  {
+   "form": "Stern",
+   "lam": 0.99,
+   "N": 200,
+   "R": 2000,
+   "richtig": 70,
+   "fehl": 1930,
+   "ein_kante": 67
+  },
+  {
+   "form": "Stern",
+   "lam": 0.99,
+   "N": 400,
+   "R": 2000,
+   "richtig": 637,
+   "fehl": 1363,
+   "ein_kante": 152
+  },
+  {
+   "form": "Stern",
+   "lam": 0.99,
+   "N": 800,
+   "R": 2000,
+   "richtig": 1658,
+   "fehl": 342,
+   "ein_kante": 121
+  },
+  {
+   "form": "Stern",
+   "lam": 0.99,
+   "N": 1600,
+   "R": 2000,
+   "richtig": 1989,
+   "fehl": 11,
+   "ein_kante": 7
+  },
+  {
+   "form": "Stern",
+   "lam": 0.99,
+   "N": 3200,
+   "R": 2000,
+   "richtig": 2000,
+   "fehl": 0,
+   "ein_kante": 0
+  }
+ ],
+ "e2_strang": [
+  {
+   "lam_w": 0.2,
+   "N": 50,
+   "R": 1500,
+   "richtig": 288,
+   "fehl": 1212,
+   "fehlt_schwache": 1102,
+   "ein_kante": 943,
+   "m_summe": 10.920499774345505
+  },
+  {
+   "lam_w": 0.2,
+   "N": 100,
+   "R": 1500,
+   "richtig": 554,
+   "fehl": 946,
+   "fehlt_schwache": 925,
+   "ein_kante": 925,
+   "m_summe": 10.920499774345505
+  },
+  {
+   "lam_w": 0.2,
+   "N": 200,
+   "R": 1500,
+   "richtig": 813,
+   "fehl": 687,
+   "fehlt_schwache": 687,
+   "ein_kante": 687,
+   "m_summe": 10.920499774345505
+  },
+  {
+   "lam_w": 0.2,
+   "N": 400,
+   "R": 1500,
+   "richtig": 1116,
+   "fehl": 384,
+   "fehlt_schwache": 384,
+   "ein_kante": 384,
+   "m_summe": 10.920499774345505
+  },
+  {
+   "lam_w": 0.3,
+   "N": 50,
+   "R": 1500,
+   "richtig": 453,
+   "fehl": 1047,
+   "fehlt_schwache": 873,
+   "ein_kante": 787,
+   "m_summe": 24.92623129421334
+  },
+  {
+   "lam_w": 0.3,
+   "N": 100,
+   "R": 1500,
+   "richtig": 842,
+   "fehl": 658,
+   "fehlt_schwache": 637,
+   "ein_kante": 635,
+   "m_summe": 24.92623129421334
+  },
+  {
+   "lam_w": 0.3,
+   "N": 200,
+   "R": 1500,
+   "richtig": 1156,
+   "fehl": 344,
+   "fehlt_schwache": 344,
+   "ein_kante": 344,
+   "m_summe": 24.92623129421334
+  },
+  {
+   "lam_w": 0.3,
+   "N": 400,
+   "R": 1500,
+   "richtig": 1413,
+   "fehl": 87,
+   "fehlt_schwache": 87,
+   "ein_kante": 87,
+   "m_summe": 24.92623129421334
+  },
+  {
+   "lam_w": 0.4,
+   "N": 50,
+   "R": 1500,
+   "richtig": 647,
+   "fehl": 853,
+   "fehlt_schwache": 664,
+   "ein_kante": 640,
+   "m_summe": 45.25676373939308
+  },
+  {
+   "lam_w": 0.4,
+   "N": 100,
+   "R": 1500,
+   "richtig": 1098,
+   "fehl": 402,
+   "fehlt_schwache": 363,
+   "ein_kante": 388,
+   "m_summe": 45.25676373939308
+  },
+  {
+   "lam_w": 0.4,
+   "N": 200,
+   "R": 1500,
+   "richtig": 1371,
+   "fehl": 129,
+   "fehlt_schwache": 129,
+   "ein_kante": 128,
+   "m_summe": 45.25676373939308
+  },
+  {
+   "lam_w": 0.4,
+   "N": 400,
+   "R": 1500,
+   "richtig": 1487,
+   "fehl": 13,
+   "fehlt_schwache": 13,
+   "ein_kante": 13,
+   "m_summe": 45.25676373939308
+  },
+  {
+   "lam_w": 0.5,
+   "N": 50,
+   "R": 1500,
+   "richtig": 758,
+   "fehl": 742,
+   "fehlt_schwache": 464,
+   "ein_kante": 570,
+   "m_summe": 72.79373615412781
+  },
+  {
+   "lam_w": 0.5,
+   "N": 100,
+   "R": 1500,
+   "richtig": 1265,
+   "fehl": 235,
+   "fehlt_schwache": 194,
+   "ein_kante": 225,
+   "m_summe": 72.79373615412781
+  },
+  {
+   "lam_w": 0.5,
+   "N": 200,
+   "R": 1500,
+   "richtig": 1476,
+   "fehl": 24,
+   "fehlt_schwache": 24,
+   "ein_kante": 24,
+   "m_summe": 72.79373615412781
+  },
+  {
+   "lam_w": 0.5,
+   "N": 400,
+   "R": 1500,
+   "richtig": 1496,
+   "fehl": 4,
+   "fehlt_schwache": 4,
+   "ein_kante": 4,
+   "m_summe": 72.79373615412781
+  },
+  {
+   "lam_w": 0.6,
+   "N": 50,
+   "R": 1500,
+   "richtig": 890,
+   "fehl": 610,
+   "fehlt_schwache": 324,
+   "ein_kante": 491,
+   "m_summe": 108.98174038984875
+  },
+  {
+   "lam_w": 0.6,
+   "N": 100,
+   "R": 1500,
+   "richtig": 1381,
+   "fehl": 119,
+   "fehlt_schwache": 77,
+   "ein_kante": 116,
+   "m_summe": 108.98174038984875
+  },
+  {
+   "lam_w": 0.6,
+   "N": 200,
+   "R": 1500,
+   "richtig": 1494,
+   "fehl": 6,
+   "fehlt_schwache": 6,
+   "ein_kante": 6,
+   "m_summe": 108.98174038984875
+  },
+  {
+   "lam_w": 0.6,
+   "N": 400,
+   "R": 1500,
+   "richtig": 1500,
+   "fehl": 0,
+   "fehlt_schwache": 0,
+   "ein_kante": 0,
+   "m_summe": 108.98174038984875
+  },
+  {
+   "lam_w": 0.8,
+   "N": 50,
+   "R": 1500,
+   "richtig": 968,
+   "fehl": 532,
+   "fehlt_schwache": 92,
+   "ein_kante": 421,
+   "m_summe": 219.46577012796888
+  },
+  {
+   "lam_w": 0.8,
+   "N": 100,
+   "R": 1500,
+   "richtig": 1444,
+   "fehl": 56,
+   "fehlt_schwache": 5,
+   "ein_kante": 55,
+   "m_summe": 219.46577012796888
+  },
+  {
+   "lam_w": 0.8,
+   "N": 200,
+   "R": 1500,
+   "richtig": 1500,
+   "fehl": 0,
+   "fehlt_schwache": 0,
+   "ein_kante": 0,
+   "m_summe": 219.46577012796888
+  },
+  {
+   "lam_w": 0.8,
+   "N": 400,
+   "R": 1500,
+   "richtig": 1500,
+   "fehl": 0,
+   "fehlt_schwache": 0,
+   "ein_kante": 0,
+   "m_summe": 219.46577012796888
+  }
+ ],
+ "e2_gemischt": [
+  {
+   "N": 50,
+   "R": 3000,
+   "richtig": 907,
+   "fehl": 2093,
+   "fehlt_schwaechste": 1113,
+   "fehlt_engste": 1190,
+   "ein_kante": 1248,
+   "auc_lam_min": 0.5928397856876837,
+   "auc_abstand": 0.6147050782494913,
+   "se_a": 0.011487670423143777,
+   "se_b": 0.011247153784219494,
+   "se_diff": 0.010288983675444719
+  },
+  {
+   "N": 100,
+   "R": 3000,
+   "richtig": 1942,
+   "fehl": 1058,
+   "fehlt_schwaechste": 546,
+   "fehlt_engste": 592,
+   "ein_kante": 897,
+   "auc_lam_min": 0.6241923143564115,
+   "auc_abstand": 0.6444713321483708,
+   "se_a": 0.010624126201480242,
+   "se_b": 0.010492888402648705,
+   "se_diff": 0.01062256984699186
+  },
+  {
+   "N": 200,
+   "R": 3000,
+   "richtig": 2652,
+   "fehl": 348,
+   "fehlt_schwaechste": 209,
+   "fehlt_engste": 223,
+   "ein_kante": 329,
+   "auc_lam_min": 0.6457336471281705,
+   "auc_abstand": 0.7037781071756731,
+   "se_a": 0.01609237529754973,
+   "se_b": 0.014913523675213274,
+   "se_diff": 0.014922348433798945
+  },
+  {
+   "N": 400,
+   "R": 3000,
+   "richtig": 2944,
+   "fehl": 56,
+   "fehlt_schwaechste": 34,
+   "fehlt_engste": 45,
+   "ein_kante": 56,
+   "auc_lam_min": 0.6366520283385093,
+   "auc_abstand": 0.7970994274068323,
+   "se_a": 0.035598719365438944,
+   "se_b": 0.026673528689632398,
+   "se_diff": 0.02968076676091538
+  },
+  {
+   "N": 800,
+   "R": 3000,
+   "richtig": 2993,
+   "fehl": 7,
+   "fehlt_schwaechste": 5,
+   "fehlt_engste": 6,
+   "ein_kante": 7,
+   "auc_lam_min": 0.7561930218128013,
+   "auc_abstand": 0.8298410577060761,
+   "se_a": 0.06679738655526754,
+   "se_b": 0.032374302486739184,
+   "se_diff": 0.06728599562559676
+  }
+ ],
+ "e3": [
+  {
+   "R": 2000,
+   "N": 25,
+   "welt": "unabh2",
+   "p = 0,05": {
+    "summe": 3199,
+    "mind1": 1622
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 505,
+    "mind1": 448
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 145,
+    "mind1": 141
+   },
+   "Miller–Madow": {
+    "summe": 12716,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 1205.1089258286172,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 50,
+   "welt": "unabh2",
+   "p = 0,05": {
+    "summe": 3243,
+    "mind1": 1642
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 450,
+    "mind1": 414
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 101,
+    "mind1": 98
+   },
+   "Miller–Madow": {
+    "summe": 12803,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 582.3257133040024,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 100,
+   "welt": "unabh2",
+   "p = 0,05": {
+    "summe": 3047,
+    "mind1": 1579
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 419,
+    "mind1": 376
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 120,
+    "mind1": 117
+   },
+   "Miller–Madow": {
+    "summe": 12812,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 287.714779511575,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 200,
+   "welt": "unabh2",
+   "p = 0,05": {
+    "summe": 2937,
+    "mind1": 1583
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 440,
+    "mind1": 400
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 116,
+    "mind1": 114
+   },
+   "Miller–Madow": {
+    "summe": 12543,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 141.31527193466047,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 400,
+   "welt": "unabh2",
+   "p = 0,05": {
+    "summe": 2901,
+    "mind1": 1556
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 418,
+    "mind1": 373
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 102,
+    "mind1": 98
+   },
+   "Miller–Madow": {
+    "summe": 12723,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 70.6278155525665,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 25,
+   "welt": "unabh3",
+   "p = 0,05": {
+    "summe": 5026,
+    "mind1": 1870
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 882,
+    "mind1": 721
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 215,
+    "mind1": 203
+   },
+   "Miller–Madow": {
+    "summe": 13890,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "3x3": {
+     "paare": 28,
+     "summe_mi": 5347.991012626386,
+     "nenner": 112.0
+    }
+   },
+   "grad": {
+    "3": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 50,
+   "welt": "unabh3",
+   "p = 0,05": {
+    "summe": 3728,
+    "mind1": 1730
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 685,
+    "mind1": 588
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 206,
+    "mind1": 200
+   },
+   "Miller–Madow": {
+    "summe": 13706,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "3x3": {
+     "paare": 28,
+     "summe_mi": 2414.055509376094,
+     "nenner": 112.0
+    }
+   },
+   "grad": {
+    "3": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 100,
+   "welt": "unabh3",
+   "p = 0,05": {
+    "summe": 3144,
+    "mind1": 1616
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 482,
+    "mind1": 430
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 125,
+    "mind1": 123
+   },
+   "Miller–Madow": {
+    "summe": 13607,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "3x3": {
+     "paare": 28,
+     "summe_mi": 1152.2086905876697,
+     "nenner": 112.0
+    }
+   },
+   "grad": {
+    "3": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 200,
+   "welt": "unabh3",
+   "p = 0,05": {
+    "summe": 3022,
+    "mind1": 1583
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 469,
+    "mind1": 430
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 106,
+    "mind1": 104
+   },
+   "Miller–Madow": {
+    "summe": 13569,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "3x3": {
+     "paare": 28,
+     "summe_mi": 568.5787906810069,
+     "nenner": 112.0
+    }
+   },
+   "grad": {
+    "3": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 400,
+   "welt": "unabh3",
+   "p = 0,05": {
+    "summe": 2847,
+    "mind1": 1524
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 436,
+    "mind1": 392
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 102,
+    "mind1": 101
+   },
+   "Miller–Madow": {
+    "summe": 13551,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "3x3": {
+     "paare": 28,
+     "summe_mi": 282.013767256994,
+     "nenner": 112.0
+    }
+   },
+   "grad": {
+    "3": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 25,
+   "welt": "unabhmix",
+   "p = 0,05": {
+    "summe": 3729,
+    "mind1": 1742
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 635,
+    "mind1": 545
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 188,
+    "mind1": 183
+   },
+   "Miller–Madow": {
+    "summe": 13418,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 15,
+     "summe_mi": 648.5919304384922,
+     "nenner": 15.0
+    },
+    "2x4": {
+     "paare": 12,
+     "summe_mi": 1697.0523609149407,
+     "nenner": 36.0
+    },
+    "4x4": {
+     "paare": 1,
+     "summe_mi": 457.3970449484982,
+     "nenner": 9.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 6,
+     "summe": 14826,
+     "summe_mm": 18592
+    },
+    "4": {
+     "variablen": 2,
+     "summe": 13174,
+     "summe_mm": 9408
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 50,
+   "welt": "unabhmix",
+   "p = 0,05": {
+    "summe": 3129,
+    "mind1": 1638
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 502,
+    "mind1": 444
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 134,
+    "mind1": 129
+   },
+   "Miller–Madow": {
+    "summe": 13271,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 15,
+     "summe_mi": 305.1924357239354,
+     "nenner": 15.0
+    },
+    "2x4": {
+     "paare": 12,
+     "summe_mi": 771.8215913943185,
+     "nenner": 36.0
+    },
+    "4x4": {
+     "paare": 1,
+     "summe_mi": 211.7292407176021,
+     "nenner": 9.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 6,
+     "summe": 14987,
+     "summe_mm": 19141
+    },
+    "4": {
+     "variablen": 2,
+     "summe": 13013,
+     "summe_mm": 8859
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 100,
+   "welt": "unabhmix",
+   "p = 0,05": {
+    "summe": 2862,
+    "mind1": 1584
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 440,
+    "mind1": 395
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 115,
+    "mind1": 114
+   },
+   "Miller–Madow": {
+    "summe": 13162,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 15,
+     "summe_mi": 151.0305108663739,
+     "nenner": 15.0
+    },
+    "2x4": {
+     "paare": 12,
+     "summe_mi": 369.69885585852984,
+     "nenner": 36.0
+    },
+    "4x4": {
+     "paare": 1,
+     "summe_mi": 95.00405553328957,
+     "nenner": 9.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 6,
+     "summe": 15202,
+     "summe_mm": 19589
+    },
+    "4": {
+     "variablen": 2,
+     "summe": 12798,
+     "summe_mm": 8411
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 200,
+   "welt": "unabhmix",
+   "p = 0,05": {
+    "summe": 2712,
+    "mind1": 1505
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 439,
+    "mind1": 402
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 106,
+    "mind1": 103
+   },
+   "Miller–Madow": {
+    "summe": 13086,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 15,
+     "summe_mi": 75.00366968832432,
+     "nenner": 15.0
+    },
+    "2x4": {
+     "paare": 12,
+     "summe_mi": 183.1296534031289,
+     "nenner": 36.0
+    },
+    "4x4": {
+     "paare": 1,
+     "summe_mi": 46.127459667614126,
+     "nenner": 9.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 6,
+     "summe": 15125,
+     "summe_mm": 19650
+    },
+    "4": {
+     "variablen": 2,
+     "summe": 12875,
+     "summe_mm": 8350
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 400,
+   "welt": "unabhmix",
+   "p = 0,05": {
+    "summe": 2662,
+    "mind1": 1504
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 440,
+    "mind1": 396
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 113,
+    "mind1": 112
+   },
+   "Miller–Madow": {
+    "summe": 13039,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 15,
+     "summe_mi": 37.80420654884067,
+     "nenner": 15.0
+    },
+    "2x4": {
+     "paare": 12,
+     "summe_mi": 89.93376180724772,
+     "nenner": 36.0
+    },
+    "4x4": {
+     "paare": 1,
+     "summe_mi": 22.443038880753534,
+     "nenner": 9.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 6,
+     "summe": 15234,
+     "summe_mm": 19782
+    },
+    "4": {
+     "variablen": 2,
+     "summe": 12766,
+     "summe_mm": 8218
+    }
+   }
+  },
+  {
+   "R": 2000,
+   "N": 25,
+   "welt": "wald",
+   "p = 0,05": {
+    "summe": 11871,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 8691,
+    "mind1": 1998
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 6488,
+    "mind1": 1979
+   },
+   "Miller–Madow": {
+    "summe": 13825,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 4563.191990303662,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 6,
+   "richtig": 0,
+   "richtig_mm": 0,
+   "alle_wahren_im_baum": 570,
+   "wald_genau": {
+    "p = 0,05": 255,
+    "Bonferroni über 7 Kanten": 95,
+    "Bonferroni über 28 Paare": 16
+   }
+  },
+  {
+   "R": 2000,
+   "N": 50,
+   "welt": "wald",
+   "p = 0,05": {
+    "summe": 12701,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 11812,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 11164,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 13862,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 3839.6723725748334,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 6,
+   "richtig": 0,
+   "richtig_mm": 0,
+   "alle_wahren_im_baum": 1480,
+   "wald_genau": {
+    "p = 0,05": 928,
+    "Bonferroni über 7 Kanten": 1175,
+    "Bonferroni über 28 Paare": 946
+   }
+  },
+  {
+   "R": 2000,
+   "N": 100,
+   "welt": "wald",
+   "p = 0,05": {
+    "summe": 12665,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 12108,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 12032,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 13855,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 3563.2749962911385,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 6,
+   "richtig": 0,
+   "richtig_mm": 0,
+   "alle_wahren_im_baum": 1946,
+   "wald_genau": {
+    "p = 0,05": 1301,
+    "Bonferroni über 7 Kanten": 1840,
+    "Bonferroni über 28 Paare": 1912
+   }
+  },
+  {
+   "R": 2000,
+   "N": 200,
+   "welt": "wald",
+   "p = 0,05": {
+    "summe": 12655,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 12142,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 12037,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 13845,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 3424.918952757964,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 6,
+   "richtig": 0,
+   "richtig_mm": 0,
+   "alle_wahren_im_baum": 1999,
+   "wald_genau": {
+    "p = 0,05": 1345,
+    "Bonferroni über 7 Kanten": 1857,
+    "Bonferroni über 28 Paare": 1962
+   }
+  },
+  {
+   "R": 2000,
+   "N": 400,
+   "welt": "wald",
+   "p = 0,05": {
+    "summe": 12636,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 12112,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 12018,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 13842,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 3345.3241041376377,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 6,
+   "richtig": 0,
+   "richtig_mm": 0,
+   "alle_wahren_im_baum": 2000,
+   "wald_genau": {
+    "p = 0,05": 1364,
+    "Bonferroni über 7 Kanten": 1888,
+    "Bonferroni über 28 Paare": 1982
+   }
+  },
+  {
+   "R": 2000,
+   "N": 25,
+   "welt": "baum2_06",
+   "p = 0,05": {
+    "summe": 13164,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 10118,
+    "mind1": 1999
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 7543,
+    "mind1": 1983
+   },
+   "Miller–Madow": {
+    "summe": 13980,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 5384.856068779206,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 361,
+   "richtig_mm": 361,
+   "alle_wahren_im_baum": 361,
+   "wald_genau": {
+    "p = 0,05": 256,
+    "Bonferroni über 7 Kanten": 54,
+    "Bonferroni über 28 Paare": 5
+   }
+  },
+  {
+   "R": 2000,
+   "N": 50,
+   "welt": "baum2_06",
+   "p = 0,05": {
+    "summe": 13968,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 13635,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 13041,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 4685.699068736957,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 1347,
+   "richtig_mm": 1347,
+   "alle_wahren_im_baum": 1347,
+   "wald_genau": {
+    "p = 0,05": 1332,
+    "Bonferroni über 7 Kanten": 1145,
+    "Bonferroni über 28 Paare": 884
+   }
+  },
+  {
+   "R": 2000,
+   "N": 100,
+   "welt": "baum2_06",
+   "p = 0,05": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 13993,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 4398.393366741704,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 1935,
+   "richtig_mm": 1935,
+   "alle_wahren_im_baum": 1935,
+   "wald_genau": {
+    "p = 0,05": 1935,
+    "Bonferroni über 7 Kanten": 1935,
+    "Bonferroni über 28 Paare": 1928
+   }
+  },
+  {
+   "R": 2000,
+   "N": 200,
+   "welt": "baum2_06",
+   "p = 0,05": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 4286.353575624801,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 2000,
+   "richtig_mm": 2000,
+   "alle_wahren_im_baum": 2000,
+   "wald_genau": {
+    "p = 0,05": 2000,
+    "Bonferroni über 7 Kanten": 2000,
+    "Bonferroni über 28 Paare": 2000
+   }
+  },
+  {
+   "R": 2000,
+   "N": 400,
+   "welt": "baum2_06",
+   "p = 0,05": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 4209.836050494113,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 2000,
+   "richtig_mm": 2000,
+   "alle_wahren_im_baum": 2000,
+   "wald_genau": {
+    "p = 0,05": 2000,
+    "Bonferroni über 7 Kanten": 2000,
+    "Bonferroni über 28 Paare": 2000
+   }
+  },
+  {
+   "R": 2000,
+   "N": 25,
+   "welt": "baum2_04",
+   "p = 0,05": {
+    "summe": 9466,
+    "mind1": 1997
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 4102,
+    "mind1": 1791
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 2177,
+    "mind1": 1360
+   },
+   "Miller–Madow": {
+    "summe": 13821,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 2635.51387847016,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 44,
+   "richtig_mm": 44,
+   "alle_wahren_im_baum": 44,
+   "wald_genau": {
+    "p = 0,05": 6,
+    "Bonferroni über 7 Kanten": 0,
+    "Bonferroni über 28 Paare": 0
+   }
+  },
+  {
+   "R": 2000,
+   "N": 50,
+   "welt": "baum2_04",
+   "p = 0,05": {
+    "summe": 12519,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 8500,
+    "mind1": 1996
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 5979,
+    "mind1": 1960
+   },
+   "Miller–Madow": {
+    "summe": 13979,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 1964.3661616080158,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 452,
+   "richtig_mm": 452,
+   "alle_wahren_im_baum": 452,
+   "wald_genau": {
+    "p = 0,05": 264,
+    "Bonferroni über 7 Kanten": 27,
+    "Bonferroni über 28 Paare": 5
+   }
+  },
+  {
+   "R": 2000,
+   "N": 100,
+   "welt": "baum2_04",
+   "p = 0,05": {
+    "summe": 13883,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 12996,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 11785,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 13998,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 1676.1248604520479,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 1509,
+   "richtig_mm": 1509,
+   "alle_wahren_im_baum": 1509,
+   "wald_genau": {
+    "p = 0,05": 1439,
+    "Bonferroni über 7 Kanten": 1002,
+    "Bonferroni über 28 Paare": 522
+   }
+  },
+  {
+   "R": 2000,
+   "N": 200,
+   "welt": "baum2_04",
+   "p = 0,05": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 13995,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 13961,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 1512.678110226436,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 1981,
+   "richtig_mm": 1981,
+   "alle_wahren_im_baum": 1981,
+   "wald_genau": {
+    "p = 0,05": 1981,
+    "Bonferroni über 7 Kanten": 1977,
+    "Bonferroni über 28 Paare": 1945
+   }
+  },
+  {
+   "R": 2000,
+   "N": 400,
+   "welt": "baum2_04",
+   "p = 0,05": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "2x2": {
+     "paare": 28,
+     "summe_mi": 1454.9941998516636,
+     "nenner": 28.0
+    }
+   },
+   "grad": {
+    "2": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 2000,
+   "richtig_mm": 2000,
+   "alle_wahren_im_baum": 2000,
+   "wald_genau": {
+    "p = 0,05": 2000,
+    "Bonferroni über 7 Kanten": 2000,
+    "Bonferroni über 28 Paare": 2000
+   }
+  },
+  {
+   "R": 2000,
+   "N": 25,
+   "welt": "baum3_04",
+   "p = 0,05": {
+    "summe": 11205,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 5844,
+    "mind1": 1946
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 3362,
+    "mind1": 1698
+   },
+   "Miller–Madow": {
+    "summe": 13981,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "3x3": {
+     "paare": 28,
+     "summe_mi": 7973.508494188775,
+     "nenner": 112.0
+    }
+   },
+   "grad": {
+    "3": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 42,
+   "richtig_mm": 42,
+   "alle_wahren_im_baum": 42,
+   "wald_genau": {
+    "p = 0,05": 12,
+    "Bonferroni über 7 Kanten": 0,
+    "Bonferroni über 28 Paare": 0
+   }
+  },
+  {
+   "R": 2000,
+   "N": 50,
+   "welt": "baum3_04",
+   "p = 0,05": {
+    "summe": 13141,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 10318,
+    "mind1": 1999
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 7996,
+    "mind1": 1996
+   },
+   "Miller–Madow": {
+    "summe": 13998,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "3x3": {
+     "paare": 28,
+     "summe_mi": 4952.227306888554,
+     "nenner": 112.0
+    }
+   },
+   "grad": {
+    "3": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 624,
+   "richtig_mm": 624,
+   "alle_wahren_im_baum": 624,
+   "wald_genau": {
+    "p = 0,05": 478,
+    "Bonferroni über 7 Kanten": 115,
+    "Bonferroni über 28 Paare": 26
+   }
+  },
+  {
+   "R": 2000,
+   "N": 100,
+   "welt": "baum3_04",
+   "p = 0,05": {
+    "summe": 13976,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 13745,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 13299,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 13999,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "3x3": {
+     "paare": 28,
+     "summe_mi": 3677.6221690574594,
+     "nenner": 112.0
+    }
+   },
+   "grad": {
+    "3": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 1833,
+   "richtig_mm": 1833,
+   "alle_wahren_im_baum": 1833,
+   "wald_genau": {
+    "p = 0,05": 1818,
+    "Bonferroni über 7 Kanten": 1648,
+    "Bonferroni über 28 Paare": 1332
+   }
+  },
+  {
+   "R": 2000,
+   "N": 200,
+   "welt": "baum3_04",
+   "p = 0,05": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "3x3": {
+     "paare": 28,
+     "summe_mi": 3087.4982282423903,
+     "nenner": 112.0
+    }
+   },
+   "grad": {
+    "3": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 1997,
+   "richtig_mm": 1997,
+   "alle_wahren_im_baum": 1997,
+   "wald_genau": {
+    "p = 0,05": 1997,
+    "Bonferroni über 7 Kanten": 1997,
+    "Bonferroni über 28 Paare": 1997
+   }
+  },
+  {
+   "R": 2000,
+   "N": 400,
+   "welt": "baum3_04",
+   "p = 0,05": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 7 Kanten": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Bonferroni über 28 Paare": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "Miller–Madow": {
+    "summe": 14000,
+    "mind1": 2000
+   },
+   "verzerrung": {
+    "3x3": {
+     "paare": 28,
+     "summe_mi": 2789.2600630620827,
+     "nenner": 112.0
+    }
+   },
+   "grad": {
+    "3": {
+     "variablen": 8,
+     "summe": 28000,
+     "summe_mm": 28000
+    }
+   },
+   "wahr_kanten": 7,
+   "richtig": 2000,
+   "richtig_mm": 2000,
+   "alle_wahren_im_baum": 2000,
+   "wald_genau": {
+    "p = 0,05": 2000,
+    "Bonferroni über 7 Kanten": 2000,
+    "Bonferroni über 28 Paare": 2000
+   }
+  }
+ ],
+ "e5_binaer": [
+  {
+   "lam": 0.4,
+   "N": 25,
+   "R": 1000,
+   "richtig_mi": 19,
+   "richtig_korr": 20,
+   "verschieden": 52
+  },
+  {
+   "lam": 0.4,
+   "N": 50,
+   "R": 1000,
+   "richtig_mi": 212,
+   "richtig_korr": 211,
+   "verschieden": 7
+  },
+  {
+   "lam": 0.4,
+   "N": 100,
+   "R": 1000,
+   "richtig_mi": 749,
+   "richtig_korr": 750,
+   "verschieden": 2
+  },
+  {
+   "lam": 0.4,
+   "N": 200,
+   "R": 1000,
+   "richtig_mi": 988,
+   "richtig_korr": 988,
+   "verschieden": 0
+  },
+  {
+   "lam": 0.4,
+   "N": 300,
+   "R": 1000,
+   "richtig_mi": 1000,
+   "richtig_korr": 1000,
+   "verschieden": 0
+  },
+  {
+   "lam": 0.4,
+   "N": 400,
+   "R": 1000,
+   "richtig_mi": 1000,
+   "richtig_korr": 1000,
+   "verschieden": 0
+  },
+  {
+   "lam": 0.4,
+   "N": 800,
+   "R": 1000,
+   "richtig_mi": 1000,
+   "richtig_korr": 1000,
+   "verschieden": 0
+  },
+  {
+   "lam": 0.8,
+   "N": 25,
+   "R": 1000,
+   "richtig_mi": 215,
+   "richtig_korr": 219,
+   "verschieden": 41
+  },
+  {
+   "lam": 0.8,
+   "N": 50,
+   "R": 1000,
+   "richtig_mi": 672,
+   "richtig_korr": 677,
+   "verschieden": 11
+  },
+  {
+   "lam": 0.8,
+   "N": 100,
+   "R": 1000,
+   "richtig_mi": 967,
+   "richtig_korr": 967,
+   "verschieden": 0
+  },
+  {
+   "lam": 0.8,
+   "N": 200,
+   "R": 1000,
+   "richtig_mi": 1000,
+   "richtig_korr": 1000,
+   "verschieden": 0
+  },
+  {
+   "lam": 0.8,
+   "N": 300,
+   "R": 1000,
+   "richtig_mi": 1000,
+   "richtig_korr": 1000,
+   "verschieden": 0
+  },
+  {
+   "lam": 0.8,
+   "N": 400,
+   "R": 1000,
+   "richtig_mi": 1000,
+   "richtig_korr": 1000,
+   "verschieden": 0
+  },
+  {
+   "lam": 0.8,
+   "N": 800,
+   "R": 1000,
+   "richtig_mi": 1000,
+   "richtig_korr": 1000,
+   "verschieden": 0
+  }
+ ],
+ "e5_nichtlinear": [
+  {
+   "N": 25,
+   "R": 2000,
+   "richtig_mi": 1974,
+   "richtig_korr": 898,
+   "verschieden": 1096
+  },
+  {
+   "N": 50,
+   "R": 2000,
+   "richtig_mi": 2000,
+   "richtig_korr": 867,
+   "verschieden": 1133
+  },
+  {
+   "N": 100,
+   "R": 2000,
+   "richtig_mi": 2000,
+   "richtig_korr": 876,
+   "verschieden": 1124
+  },
+  {
+   "N": 200,
+   "R": 2000,
+   "richtig_mi": 2000,
+   "richtig_korr": 906,
+   "verschieden": 1094
+  },
+  {
+   "N": 300,
+   "R": 2000,
+   "richtig_mi": 2000,
+   "richtig_korr": 884,
+   "verschieden": 1116
+  },
+  {
+   "N": 400,
+   "R": 2000,
+   "richtig_mi": 2000,
+   "richtig_korr": 920,
+   "verschieden": 1080
+  },
+  {
+   "N": 800,
+   "R": 2000,
+   "richtig_mi": 2000,
+   "richtig_korr": 889,
+   "verschieden": 1111
+  }
+ ],
+ "exakt": {
+  "bias_2x2": {
+   "10": 1.2991678609474406,
+   "25": 1.0774044646630332,
+   "50": 1.03316661900627,
+   "100": 1.0157206472074864
+  },
+  "verhaeltnis_2x4_zu_2x2_N12": 3.1894011733623175
+ }
+}
