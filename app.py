@@ -96,11 +96,26 @@ das mit der größten Likelihood. Die Demo fragt, wann das den **wahren Baum** f
 herauskommt, was bei einer Wahrheit **ohne Baumform** und was bei einem **anderen Gewicht** als der MI.
 
 Anwendungsbeispiel: acht erfundene Merkmale eines Fertigungsloses (je gut/schlecht), von denen man wissen will, welche Merkmale unmittelbar zusammenhängen. Alle Daten sind erfunden,
-die Demo gibt keine Beratung. Sie ist Teil einer Reihe über Bäume; die Zählweise der Bäume ist immer genannt: **beschriftete Bäume über den Variablen X1 bis X8**.
+die Demo gibt keine Beratung. Sie ist ein Stück der Linie „Bäume zählen“; die Zählweise der Bäume ist immer genannt: **beschriftete Bäume über den Variablen X1 bis X8**.
 
-Weiter unten: vier weitere Abschnitte mit Messungen (**🔬 Experiment 2 bis 5**), **🚧 Wo die Annahmen enden** und der Expander **📐 Mathematische Formulierung**.
+Eine Kurzfassung ohne Formeln öffnet „💬 In einfachen Worten“. Weiter unten: vier weitere Abschnitte mit Messungen (**🔬 Experiment 2 bis 5**), **🚧 Wo die Annahmen enden** und der Expander **📐 Mathematische Formulierung**.
 """
 )
+
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/chow-liu-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Die Demo beginnt mit einer Tabelle aus Ja-Nein-Werten, etwa zu mehreren Merkmalen eines Fertigungsloses. Gesucht ist ein Baum: Jedes Merkmal ist ein Punkt, und eine Verbindung zeichnet man nur zwischen Merkmalen, die unmittelbar zusammenhängen. Ein Zusammenhang über einen Umweg bekommt keine eigene Verbindung. Der **Chow–Liu-Baum** misst dafür zuerst, wie stark jedes Paar von Merkmalen zusammenhängt (die **gegenseitige Information**), und nimmt dann die stärksten Verbindungen, die keinen Kreis schließen.
+
+Weil die Demo mit erfundenen Welten arbeitet, kennt sie den wahren Baum und kann nachsehen, ob das Verfahren ihn zurückholt. Das hängt von der Zahl der Zeilen ab, und stärkere Zusammenhänge sind nicht automatisch leichter zu finden. Die Demo zeigt, welche Verbindung bei einem Fehler zuerst fehlt. Das Verfahren zeichnet außerdem einen Baum, auch wenn nichts zusammenhängt: Ob eine Verbindung echt ist, sagt erst ein Test. Ist die wahre Abhängigkeit kein Baum, erfasst der beste Baum nur einen Teil davon.
+
+Alle Daten sind erfunden. Die Aussagen gelten für diese Welten, nicht für echte Tabellen, und sie sagen nichts über Ursachen: Die Verbindungen haben keine Richtung.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/chow-liu-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
 
 hb = EV.handbeispiel()
 with st.expander("So funktioniert der Chow–Liu-Baum", expanded=True):
@@ -309,11 +324,37 @@ st.markdown(EV.grenzen_tabelle())
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/chow-liu-erklaert.json, nicht von Hand ändern)
     st.markdown(
         r"""
-**Lesehilfe.** $X_1,\dots,X_d$ sind die Variablen, $p$ ihre gemeinsame Verteilung, $\hat p$ die Häufigkeiten in $N$ Zeilen; $\ln$ ist der natürliche Logarithmus, die Einheit der Information heißt nat.
-$T$ ist ein Baum über den Variablen (eine Menge von $d-1$ Kanten ohne Kreis); $r$ und $c$ sind die Zustandszahlen zweier Variablen.
+**Lesehilfe.** Gegeben ist eine Tabelle mit $N$ Zeilen und $d$ diskreten Variablen. Gesucht ist ein Baum über den Variablen, der ihre Abhängigkeiten am besten beschreibt: der Spannbaum mit der größten Summe der gegenseitigen Information.
 
+| Symbol | Bedeutung |
+|---|---|
+| $X_1,\dots,X_d$ | die Variablen (Spalten der Tabelle), $d$ ist ihre Zahl |
+| $N$ | Zahl der Zeilen der Tabelle |
+| $p$, $\hat p$ | gemeinsame Verteilung der Variablen bzw. ihre Häufigkeiten in den $N$ Zeilen |
+| $\ln$, nat | natürlicher Logarithmus; die Einheit der Information heißt nat |
+| $T$ | ein Baum über den Variablen: eine Menge von $d-1$ Kanten ohne Kreis |
+| $I(X_i;X_j)$, $\hat I$ | gegenseitige Information (mutual information) eines Paares; mit Dach: aus den Häufigkeiten geschätzt |
+| $H(X_i)$, $\hat H$ | Entropie einer Variablen; mit Dach: aus den Häufigkeiten geschätzt |
+| $I_{\text{ges}}$ | Multi-Information: $\sum_i H(X_i)-H(X)$, die Abhängigkeit insgesamt |
+| $p_T$ | die Verteilung des Baummodells zu $T$ |
+| $\mathrm{KL}(p\,\|\,p_T)$ | Kullback–Leibler-Divergenz: was der Baum von der Wahrheit nicht erklärt |
+| $\ell(T)$ | Log-Likelihood des Baums |
+| $r$, $c$ | Zahl der Zustände zweier Variablen |
+| $G$, $\chi^2$ | Prüfgröße des G-Tests und ihre Näherungsverteilung bei Unabhängigkeit |
+| $\alpha$, $m$ | Niveau eines Tests und Zahl der Tests (Bonferroni-Korrektur) |
+| $\lambda$ | Stärke einer Kante der erfundenen Welt (0: unabhängig, 1: zwei gleiche Spalten) |
+| $M$, $W_T(f)$, $f$, $e$ | Abstand $M$; $f$ eine Nicht-Kante, $W_T(f)$ ihr Weg im Baum, $e$ eine Kante auf diesem Weg |
+| $H_b$ | binäre Entropie (in nat) |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/chow-liu-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
+    st.markdown(
+        r"""
 **Gegenseitige Information** (mutual information) eines Paares:
 $$I(X_i;X_j)=\sum_{a,b}p_{ij}(a,b)\,\ln\frac{p_{ij}(a,b)}{p_i(a)\,p_j(b)}\ \ge 0 .$$
 

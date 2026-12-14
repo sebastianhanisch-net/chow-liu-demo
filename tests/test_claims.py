@@ -183,7 +183,9 @@ def test_e5_zeilen():
     _in_readme(f"in {min(v[(0.4, 25)], v[(0.8, 25)])} bis {max(v[(0.4, 25)], v[(0.8, 25)])} von 1.000 Datensätzen")
     assert v[(0.8, 100)] == 0 and v[(0.4, 100)] <= 2 and all(0.43 <= T.e5_nichtlinear_zelle(nn)["richtig_korr"] / 2000 <= 0.46 for nn in C.E5_NS)
     n = T.e5_nichtlinear_zelle(300)
-    _in_readme(f"MI {pz(n['richtig_mi'], n['R'])}, Betrag der Korrelation {pz(n['richtig_korr'], n['R'])} richtig")
+    punkt = lambda k: f"{k:,}".replace(",", ".")   # noqa: E731
+    _in_readme(f"MI {pz(n['richtig_mi'], n['R'])} ({punkt(n['richtig_mi'])} von {punkt(n['R'])}), Betrag der Korrelation {pz(n['richtig_korr'], n['R'])} ({punkt(n['richtig_korr'])} von {punkt(n['R'])}) richtig")
+    assert n["richtig_mi"] == n["R"] == 2000 and n["richtig_korr"] == 884
     assert n["R"] == 2000 and abs(n["richtig_korr"] / n["R"] - 0.457) < 1.5 * T.se(n["richtig_korr"], n["R"])      # Plan: 45,7 %, innerhalb von 1,5 Standardfehlern
 
 
@@ -203,7 +205,7 @@ def test_readme_zaehlt_die_zufalls_und_konstanten_richtig():
     sys.path.insert(0, str(ROOT / "tools"))
     assert import_module("chl_make_tables").REIHE == 200412 == TAB["meta"]["reihe"]
     assert "github.com/sebastianhanisch-net/chow-liu-demo" in README and "https://sebastianhanisch-chow-liu-demo.streamlit.app/" in README
-    assert "erste Demo des Portfolios, die die Struktur eines Abhängigkeitsbaums zwischen diskreten Variablen aus Daten schätzt" in README
+    assert "erste Demo des Portfolios" not in README          # Neuheitsaussage entfernt („Im Portfolio kein Treffer“ ist keine Neuheitsaussage)
 
 
 def test_app_nennt_die_versuchszahlen_der_tabellen():
