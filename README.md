@@ -4,7 +4,7 @@
 
 Interaktive Konzept-Demo zum **Chow–Liu-Baum** (englisch Chow–Liu tree), ein Stück der Linie „Bäume zählen“ von [Sebastian Hanisch](https://sebastianhanisch.net); das Repository gehört zu `github.com/sebastianhanisch-net/chow-liu-demo`. Aus einer Tabelle diskreter Variablen wird der Baum der stärksten Abhängigkeiten gebaut: für jedes Paar die gegenseitige Information (MI, englisch mutual information), dann der Spannbaum mit der größten MI-Summe. Die Demo misst in erfundenen Welten mit 8 Variablen, wann der wahre Baum gefunden wird, welche Kante zuerst verloren geht, was bei reinem Rauschen herauskommt, was bei einer Wahrheit ohne Baumform und was bei einem anderen Gewicht als der MI. Alle Daten sind erfunden; die Demo gibt keine Beratung. Anwendungsbeispiel: acht erfundene Merkmale eines Fertigungsloses (je gut oder schlecht), von denen man wissen will, welche unmittelbar zusammenhängen.
 
-Abgrenzung: `strukturlernen-demo` zeigt nach ihrer README (lokale Kopie vom 29. und 30.11.2026, nicht gegen das Live-Repo geprüft) den PC-Algorithmus für lineare Gauß-Modelle mit Teilkorrelationen und Ursachendiagrammen; hier geht es um diskrete Daten und ein Baummodell mit Likelihood.
+Abgrenzung: `strukturlernen-demo` zeigt nach ihrer README den PC-Algorithmus für lineare Gauß-Modelle mit Teilkorrelationen und Ursachendiagrammen; hier geht es um diskrete Daten und ein Baummodell mit Likelihood.
 
 ## Kernfrage und Kernbotschaft
 
@@ -17,9 +17,9 @@ Was die Aussagen **nicht** sagen: nichts über echte Daten, nichts über Daten m
 ## Modell
 
 * **Welt (erfunden):** 8 Variablen X1 bis X8 mit k Zuständen (meist 2), der wahre Baum ist gleichverteilt über alle 8^6 = 262.144 beschrifteten Bäume (Prüfer-Code) oder ein Pfad oder ein Stern. Jede Kante ist ein symmetrischer Kanal der Stärke λ: der Kindwert gleicht dem Vaterwert mit Wahrscheinlichkeit (1 + (k−1)λ)/k, jeder andere Wert hat (1 − λ)/k; die Wurzel ist gleichverteilt. λ = 0 heißt unabhängig, λ = 1 zwei gleiche Spalten.
-* **Verfahren:** Zählen, MI jedes Paares, Kruskal auf den MI-Gewichten (eigenes Union-Find; Gleichstände werden zufällig aufgelöst: zu jedem Gewicht kommt 1e-12 mal eine Zufallszahl aus einem eigenen Strom). Unter allen Baummodellen hat dieser Baum die größte Likelihood (Chow und Liu, 1968).
+* **Verfahren:** Zählen, MI jedes Paares, Kruskal auf den MI-Gewichten (eigenes Union-Find; Gleichstände werden zufällig aufgelöst: zu jedem Gewicht kommt 1e-12 mal eine Zufallszahl aus einem eigenen Strom). Unter allen Baummodellen hat dieser Baum die größte Likelihood (Chow und Liu, 1968, zitiert nach Tan u. a.).
 * **Maße:** *Anteil richtig* = Versuche mit genau der wahren Kantenmenge ÷ Versuche. *Abstand M* (nur binär, symmetrisch) = kleinster Abstand zwischen der MI der schwächsten Baumkante auf dem Weg einer Nicht-Kante und der MI dieser Nicht-Kante; bei gleichen Stärken M(λ) = MI(λ) − MI(λ²). *Anteil erfasst* = Σ MI der Baumkanten ÷ Multi-Information = 1 − KL ÷ Multi-Information.
-* **Filter** für die 7 Kanten (Experiment 3): kein Filter, MI nach Miller–Madow-Abzug größer 0, G-Test (G = 2N·MI gegen eine χ²-Schwelle) mit p = 0,05 je Kante, mit Bonferroni über 7 Kanten oder über alle 28 Paare. Die Formeln stehen im 📐-Expander der App.
+* **Filter** für die 7 Kanten (Experiment 3): kein Filter, MI nach Miller–Madow-Abzug größer 0 (vereinfachte Form (r − 1)(c − 1)/(2N) mit den nominellen Zustandszahlen; die Korrektur, auf die er zurückgeht, zählt die besetzten Fächer, was nur bei voll besetzter Tafel dasselbe ergibt), G-Test (G = 2N·MI gegen eine χ²-Schwelle) mit p = 0,05 je Kante, mit Bonferroni über 7 Kanten oder über alle 28 Paare. Die Formeln stehen im 📐-Expander der App.
 
 ## Methodik
 
@@ -41,7 +41,7 @@ Die Zahlen sind in `tests/test_claims.py` gegen die eingefrorenen Tabellen und d
 | Ist der Miller–Madow-Abzug ein Test? | Nein: 6,27 von 7 Kanten bestehen ihn bei N = 200 (die 7 größten von 28 Paar-MI liegen in etwa neun von zehn Fällen über dem mittleren Abzug). |
 | Hub-Falle | 6 binäre und 2 Variablen mit 4 Zuständen, unabhängig, N = 200: mittlerer Grad der 4-Zustands-Variablen 3,22 (bei gleicher Zustandszahl 1,75), mit Miller–Madow-Abzug 2,09. |
 | Wie groß ist die Verzerrung der MI? | Zwei unabhängige faire Bits: Erwartung der empirischen MI ÷ 1/(2N) exakt 1,299 bei N = 10, 1,077 bei N = 25, 1,033 bei N = 50, 1,016 bei N = 100 (Aufzählung aller Zähltafeln); eine Variable mit 4 Zuständen gegen ein Bit bei N = 12: 3,189 gegen 2×2. |
-| Wald statt Baum | Baum ohne eine zufällige Kante (6 wahre Kanten), N = 200: alle 6 stehen im gelernten Baum in 1.999 von 2.000 Versuchen; der Filter liefert genau den wahren Wald in 67,2 % (p = 0,05), 92,8 % (Bonferroni über 7) und 98,1 % (Bonferroni über 28). |
+| Wald statt Baum | Baum ohne eine zufällige Kante (6 wahre Kanten, binär, λ = 0,6), N = 200: alle 6 stehen im gelernten Baum in 1.999 von 2.000 Versuchen; der Filter liefert genau den wahren Wald in 67,2 % (p = 0,05), 92,8 % (Bonferroni über 7) und 98,1 % (Bonferroni über 28). |
 | Wenn die Wahrheit kein Baum ist | Exakt: XOR (X3 = X1 xor X2): alle Paar-MI 0, jeder der 3 Bäume hat KL = ln 2 = 0,693 nat. Ring aus 4 Bits (Kopplung J = 0,5): 4 Bäume gleich gut, KL 0,0926 nat von 0,5476 nat, der beste Baum erfasst 83,1 %. Ring aus 6 Bits, J = 0,6: 6 Bäume gleich gut, 85,7 % erfasst. |
 | Welches Gewicht? | Binär, N = 100 (1.000 Versuche): MI und der Betrag der Korrelation geben bei λ = 0,8 in 0 von 1.000 Datensätzen verschiedene Bäume (je 96,7 % richtig); das gilt ab etwa N = 100, bei λ = 0,8 sind es 41 von 1.000 Datensätzen bei N = 25 und 11 von 1.000 bei N = 50. Konstruierte Welt Y = X², N = 300 (2.000 Versuche): MI 100,0 % (2.000 von 2.000), Betrag der Korrelation 44,2 % (884 von 2.000) richtig (ein Münzwurf zwischen den beiden Kandidaten für die zweite Kante ergäbe 50 %; die Korrelation liegt in allen sieben gemessenen N von 25 bis 800 darunter, bei 43 bis 46 %). |
 
@@ -61,10 +61,10 @@ Die Zahlen sind in `tests/test_claims.py` gegen die eingefrorenen Tabellen und d
 * Der Abstand M ist nur für binäre, symmetrische Kanäle definiert und berechnet.
 * Zählweise: immer beschriftete Bäume; „gleich gute Bäume“ sind Maximum-Spannbäume zu exakt gleichem Gewicht (gerundet auf 10 Stellen).
 * Die G-Test-Schwellen sind die Näherung der χ²-Verteilung; bei kleinem N und binären Tabellen ist sie ungenau (siehe Bonferroni über 28 Paare bei N = 25).
-* Experiment 5 vergleicht gegen eine **konstruierte** Welt (die Korrelation zweier Kanten ist exakt 0); in der binär-symmetrischen Welt sind beide Bäume ab etwa N = 100 praktisch gleich (bei N = 25 unterscheiden sie sich in 41 bis 52 von 1.000 Datensätzen).
+* Experiment 5 vergleicht gegen eine **konstruierte** Welt (Y = X²: die Korrelation von X und Y, einer wahren Kante, und die von Y und Z, keiner Kante, sind exakt 0); in der binär-symmetrischen Welt sind beide Bäume ab etwa N = 100 praktisch gleich (bei N = 25 unterscheiden sie sich in 41 bis 52 von 1.000 Datensätzen).
 * Die Stichproben-Häufigkeit gewählter Bäume (Experiment 4) beruht auf 100 Datensätzen; sie zeigt, dass bei gleich guten Bäumen der Zufall entscheidet, nicht die genauen Anteile.
 * Gemessen sind Anteile, nie Zeit; auf Streamlit Cloud wurde die Laufzeit nicht gemessen. Die Live-Rechnung ist ein Datensatz je Aufruf (N bis 3.200 mit 8 Variablen) und der Knopf „100 weitere Datensätze“.
-* Literatur nur als Zusammenfassung gelesen, nicht die Originale: Chow und Liu (1968), Kruskal (1956), Chow und Wagner (1973), Miller (1955), Tan, Anandkumar und Willsky (2011). „Im Portfolio kein Treffer“ ist keine Neuheitsaussage.
+* Literatur: Gelesen (in den Teilen zum Verfahren bzw. zur Verzerrung) sind Tan, Anandkumar und Willsky, JMLR 12 (2011), und Paninski, Neural Computation 15 (2003). Chow und Liu (1968) und Kruskal (1956) sind nach Tan u. a. zitiert, Miller (1955) nach Paninski; diese drei Originale sind nicht gelesen. „Im Portfolio kein Treffer“ ist keine Neuheitsaussage.
 
 ## Verifikation
 

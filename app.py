@@ -157,7 +157,7 @@ with st.sidebar:
     st.markdown("**3 · Kanten nach Rauschen**")
     e3 = st.selectbox("Welt (Abschnitt 3)", C.E3_WELT_SCHLUESSEL, key="e3_select", format_func=lambda k: M.E3_WELTEN[k]["text"], help="Unabhängige Variablen (kein wahrer Zusammenhang) oder Welten mit wahrem Baum.")
     e3n = st.select_slider("Zeilen N (Abschnitt 3)", C.E3_NS, key="e3n_slider", help="Zeilen des Datensatzes in Abschnitt 3.")
-    e3k = st.selectbox("Filter für die Kanten", C.E3_KORREKTUREN, key="e3k_select", help="Welche der 7 Kanten des Baums behalten werden: keiner, Miller–Madow-Abzug, G-Test ohne oder mit Bonferroni-Korrektur.")
+    e3k = st.selectbox("Filter für die Kanten", C.E3_KORREKTUREN, key="e3k_select", help="Welche der 7 Kanten des Baums behalten werden: keiner, Miller–Madow-Abzug (vereinfacht, mit den nominellen Zustandszahlen), G-Test ohne oder mit Bonferroni-Korrektur.")
     st.markdown("**4 · Die Wahrheit ist kein Baum**")
     e4 = st.selectbox("Welt (Abschnitt 4)", C.E4_WELTEN, key="e4_select", help="Exakt gerechnet: Baum zum Vergleich, XOR, oder ein Ring aus 4, 6 oder 8 Bits (Kopplung J).")
     e4n = st.select_slider("Zeilen N (Abschnitt 4)", C.E4_NS, key="e4n_slider", help="Zeilen der Datensätze für die Häufigkeit der gewählten Bäume.")
@@ -369,7 +369,7 @@ und der größte Spannbaum auf den Gewichten $\hat I$ (Kruskal) ist der Maximum-
 
 **Verzerrung.** Bei Unabhängigkeit ist $\hat I>0$ im Mittel:
 $$\mathbb E[\hat I]\approx\frac{(r-1)(c-1)}{2N}\qquad\text{(Näherung; exakt wird in Experiment 3 gerechnet).}$$
-Der Miller–Madow-Abzug zieht genau diesen Wert ab. Die Prüfgröße $G=2N\hat I$ ist bei Unabhängigkeit näherungsweise $\chi^2_{(r-1)(c-1)}$-verteilt; die Bonferroni-Korrektur teilt das Niveau $\alpha$ durch die Zahl der Tests $m$ (7 Kanten oder 28 Paare):
+Der Abzug, den die Demo „Miller–Madow“ nennt, zieht diesen Näherungswert ab. Er geht auf eine Korrektur der geschätzten Entropie um (Zahl der besetzten Fächer $-\,1)/(2N)$ zurück (Miller 1955, zitiert nach Paninski); die Demo setzt dafür die nominellen Zustandszahlen $r$ und $c$ ein, nicht die besetzten Fächer. Die Prüfgröße $G=2N\hat I$ ist bei Unabhängigkeit näherungsweise $\chi^2_{(r-1)(c-1)}$-verteilt; die Bonferroni-Korrektur teilt das Niveau $\alpha$ durch die Zahl der Tests $m$ (7 Kanten oder 28 Paare):
 $$\alpha_{\text{je Test}}=\alpha/m .$$
 
 **Abstand $M$** (nur binäre, symmetrische Kanäle). Zu einer Nicht-Kante $f$ gehört der Weg $W_T(f)$ im Baum, die Stärke von $f$ ist das Produkt der Stärken auf dem Weg:
@@ -378,8 +378,8 @@ Je kleiner $M$, desto knapper ist die Entscheidung zwischen einer Baumkante und 
 
 **Zufallsrate.** Fällt in Experiment 2 eine Kante aus, ohne dass eine bestimmte Kante gefährdet ist, trifft es jede der 7 Kanten mit Wahrscheinlichkeit $1/7\approx 14\,\%$.
 
-**Literatur** (aus der Literatur, nur Zusammenfassungen gelesen, nicht die Originale): Chow und Liu (1968, IEEE Transactions on Information Theory 14(3)) zum Baumverfahren; Kruskal (1956, Proceedings of the AMS 7(1)) zum Spannbaum;
-Chow und Wagner (1973) zur Konsistenz; Miller (1955) zur Verzerrung der MI; Tan, Anandkumar und Willsky (2011, Journal of Machine Learning Research 12) zu Fehlerraten beim Baumlernen.
+**Literatur.** Gelesen (in den Teilen zum Verfahren bzw. zur Verzerrung): V. Y. F. Tan, A. Anandkumar und A. S. Willsky, *Learning High-Dimensional Markov Forest Distributions: Analysis of Error Rates*, Journal of Machine Learning Research 12 (2011); L. Paninski, *Estimation of Entropy and Mutual Information*, Neural Computation 15 (2003).
+Nach diesen Arbeiten zitiert, nicht im Original gelesen: Chow und Liu (1968) zum Baumverfahren und Kruskal (1956) zum Spannbaum (nach Tan u. a.), Miller (1955) zur Verzerrung (nach Paninski).
         """
     )
 

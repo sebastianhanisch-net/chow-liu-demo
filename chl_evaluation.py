@@ -235,7 +235,7 @@ def verdict_e3(welt: str, n: int, korr: str, z: dict) -> tuple:
         if korr == "Bonferroni über 28 Paare":
             satz += " Nominal wären es höchstens 5 % der Versuche."
         if korr == "Miller–Madow":
-            satz += (" Der Miller–Madow-Abzug korrigiert die Verzerrung der MI im Mittel, er ist kein Test: die 7 größten von 28 Paar-MI liegen in etwa neun von zehn Fällen über dem Mittel der Verzerrung "
+            satz += (" Der Miller–Madow-Abzug gleicht die Verzerrung der MI im Mittel in erster Näherung aus, er ist kein Test: die 7 größten von 28 Paar-MI liegen in etwa neun von zehn Fällen über dem Mittel der Verzerrung "
                      "(Deutung der Messung).")
         gruppen = sorted(z["grad"], key=int)
         if len(gruppen) > 1:
